@@ -8,6 +8,8 @@ Computer Engineering Department, Bilkent University
 
 **Contact:** dastmalchi@bilkent.edu.tr, m.mahmoody@bilkent.edu.tr
 
+**Archived version (Zenodo):** https://doi.org/10.5281/zenodo.25567218
+
 The repository contains the deterministic certificate for DLM-SVDD, the
 certifiable encoders, the training code, the attacks, the baselines, and the
 scripts of every experiment in the paper. An archived copy of this repository
