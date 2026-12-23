@@ -1,0 +1,8 @@
+# Versions used for the experiments (Python 3.12.3).
+# PyTorch and torchvision were the CUDA 13.0 builds (2.14.1+cu130, 0.29.1+cu130);
+# install the build that matches your CUDA version.
+torch==2.14.1
+torchvision==0.29.1
+numpy==2.5.4
+scipy==1.18.1
+scikit-learn==1.9.1

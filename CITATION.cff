@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper given in the README."
+title: "Certified DLM-SVDD: code for the paper 'Certified Deep Large-Margin SVDD for Robust Anomaly Detection'"
+type: software
+authors:
+  - family-names: "Dastmalchi Saei"
+    given-names: "Alireza"
+    affiliation: "Computer Engineering Department, Bilkent University"
+  - family-names: "Mahmoody"
+    given-names: "Mohammad"
+    affiliation: "Computer Engineering Department, Bilkent University"
+license: MIT
+keywords:
+  - anomaly detection
+  - certified robustness
+  - adversarial robustness
+  - support vector data description
+  - Lipschitz neural networks
